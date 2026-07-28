@@ -1,0 +1,23 @@
+python/03-integrate/protocols/unstructured-transform-mcp/AGENTCORE_GATEWAY.md
+  s_e8b375b4c95ae5::t_9c022f7b5a780a 55
+python/03-integrate/protocols/unstructured-transform-mcp/README.md
+  s_e8b375b4c95ae5::t_ddc4d1afcb964a 31,34,37,42,47
+python/03-integrate/protocols/unstructured-transform-mcp/main.py
+  s_e8b375b4c95ae5::t_3f3ae0447443cb 10-12,84-85,102,105,107
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "ebc66dc4e8815e945182f114b21b574238c10ed0",
+  "prompts": {},
+  "sessions": {
+    "s_e8b375b4c95ae5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e949db8a-1ad2-4786-95e6-0a59728e0d24",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "David Dizon <dizon@unstructured.io>"
+    }
+  }
+}
